@@ -11,7 +11,7 @@ This repository allows macOS users to easily install and update my tools using t
 
 | Tool | Description | Install Command |
 |------|-------------|-----------------|
-| **🖥️ ZenDisp** | Native macOS Virtual Display Manager | `brew install SamSeenX/apps/zendisp` |
+| **🖥️ ZenDisp** | Native macOS Virtual Display Manager | `brew install SamSeenX/apps/zendisp && xattr -cr /Applications/ZenDisp.app` |
 | **📦 DiskMan** | Enhanced Disk Space Analyzer | `brew install SamSeenX/apps/diskman` |
 | **🖼️ IMP** | Image Optimizer CLI Tool | `brew install SamSeenX/apps/imp` |
 | **🤖 TermDroid** | Android Terminal Cockpit & Control Center | `brew install SamSeenX/apps/termdroid` |
@@ -27,7 +27,7 @@ To add this tap and install tools:
 brew tap SamSeenX/apps
 
 # Install tools
-brew install zendisp
+brew install zendisp && xattr -cr /Applications/ZenDisp.app
 brew install diskman
 brew install imp
 brew install termdroid
@@ -36,7 +36,7 @@ brew install termdroid
 Or install directly in one line:
 
 ```bash
-brew install SamSeenX/apps/zendisp
+brew install SamSeenX/apps/zendisp && xattr -cr /Applications/ZenDisp.app
 brew install SamSeenX/apps/diskman
 brew install SamSeenX/apps/imp
 brew install SamSeenX/apps/termdroid
