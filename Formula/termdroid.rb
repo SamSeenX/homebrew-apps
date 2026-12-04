@@ -1,15 +1,15 @@
 class Termdroid < Formula
   desc "Terminal cockpit for Android: mirroring, storage, telemetry, and input bridge"
   homepage "https://github.com/SamSeenX/TermDroid"
-  version "0.8.2"
+  version "0.8.3"
   license "MIT"
 
   if Hardware::CPU.arm?
-    url "https://github.com/SamSeenX/TermDroid/releases/download/v0.8.2/termdroid-v0.8.2-darwin-arm64.tar.gz"
-    sha256 "758ab1115c3ba59a8d3121acf1d23e23ee68ef3868844f094b1880f9d4e480e6"
+    url "https://github.com/SamSeenX/TermDroid/releases/download/v0.8.3/termdroid-v0.8.3-darwin-arm64.tar.gz"
+    sha256 "0bbb455f5ebc97e81061b98a6701c80998650c7d3a0f9cafd830b59ea195c425"
   else
-    url "https://github.com/SamSeenX/TermDroid/releases/download/v0.8.2/termdroid-v0.8.2-darwin-amd64.tar.gz"
-    sha256 "45c6b7531183a8e835af05190b2c92ba007c5faa27223a66f5f5100156dba5d2"
+    url "https://github.com/SamSeenX/TermDroid/releases/download/v0.8.3/termdroid-v0.8.3-darwin-amd64.tar.gz"
+    sha256 "4a5bb5c4e15d7abab1fcdbbf8e596acfc5cb9937651f9598961a7576a57cd5d2"
   end
 
   depends_on "scrcpy"
