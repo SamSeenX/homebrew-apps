@@ -1,6 +1,6 @@
 cask "zendisp" do
-  version "0.7.0"
-  sha256 "e1db490fe51667d6dc8e2a104f64a0fe97584dcd3de7cf0ea344b62e1bf5b473"
+  version "0.8.0"
+  sha256 "a3b0397f4a207909ddbfa1129615197278f1a1b6eb67b6401d86fab84bdbff32"
 
   url "https://github.com/SamSeenX/ZenDisp/releases/download/v#{version}/ZenDisp.dmg"
   name "ZenDisp"
